@@ -132,16 +132,7 @@ WHERE status='APPROVED' AND end_date &lt; CURRENT_DATE;
 </li>
 </ul>
 <hr>
-<h2>✅ Next Step</h2>
-<p>Would you like me to now generate:</p>
-<ul>
-<li>
-<p>A <strong>UML ERD diagram (visual)</strong> and</p>
-</li>
-<li>
-<p>A <strong>UML Sequence Diagram</strong> for the <em>quantity-aware approval flow</em></p>
-</li>
-</ul>
-<p>so that you can include them in your assignment documentation?</p></body></html><!--EndFragment-->
+
+</body></html><!--EndFragment-->
 </body>
 </html>
