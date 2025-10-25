@@ -2,12 +2,7 @@ Welcome to the School-Equipment-Lending-Portal wiki!
 
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><p>Perfect 👍<br>
-Here’s your <strong>revised and improved version</strong> of the design document — now updated with:<br>
-✅ the <strong>quantity-aware overlap enhancement</strong>,<br>
-✅ the <strong><code inline="">requested_quantity</code></strong> addition,<br>
-✅ <strong>optional enhancements</strong> (dynamic availability, EquipmentAvailability view, overdue tracking), and<br>
-✅ clarification of <strong>Admin/Staff flow improvements</strong>.</p>
+<!--StartFragment--><html><head></head><body>
 <hr>
 <h1>🏫 School-Equipment-Lending-Portal</h1>
 <p>A web-based platform to efficiently manage and track the borrowing, approval, issuing, and return of shared school assets (e.g., sports kits, lab equipment, musical instruments) for students and staff.</p>
