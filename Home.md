@@ -7,7 +7,6 @@ Welcome to the School-Equipment-Lending-Portal wiki!
 <h1>🏫 School-Equipment-Lending-Portal</h1>
 <p>A web-based platform to efficiently manage and track the borrowing, approval, issuing, and return of shared school assets (e.g., sports kits, lab equipment, musical instruments) for students and staff.</p>
 <hr>
-<h2>🎯 Project Focus (Task 1 – Oct 16–17)</h2>
 <hr>
 <h2> Summary of the Assignment</h2>
 <h3><strong>Objective</strong></h3>
